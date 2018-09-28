@@ -41,39 +41,38 @@
 
 <u>8. La figura cambia de color para no ser utilizada nuevamente.</u>
 
-    * Una vez una figura es completada, el espacio entre las líneas en llenado y no se puede utilizar esa área de juego. 
+   * Una vez una figura es completada, el espacio entre las líneas en llenado y no se puede utilizar esa área de juego. 
 
 <u>9. El jugador obtendrá puntos según la cantidad de segmentos por cada figura completada.</u>
 
-    * Cada línea valdrá 3 puntos, mientras más líneas contenga la figura más puntos se sumarán al jugador
+   * Cada línea valdrá 3 puntos, mientras más líneas contenga la figura más puntos se sumarán al jugador
 
 <u>10. El servidor quiere enviar el estado de la malla cuando el cliente lo solicite (al soltar el mouse).</u>
 
-    * Se creará un archivo JSON donde se guardará el estado de la malla.
-    * Este archivo será enviado y recibido a través del servidor a ambos clientes (jugadores).
+   * Se creará un archivo JSON donde se guardará el estado de la malla.
+   * Este archivo será enviado y recibido a través del servidor a ambos clientes (jugadores).
 
 <u>11. El cliente quiere enviar sus acciones al servidor para que se actualice.</u>
 
-    * Cuando se complete una línea en la malla, el turno terminará para el cliente (jugador).
-    * El archivo JSON será enviado a través del servidor para que la malla del otro cliente(jugador) sea actualizada.
+   * Cuando se complete una línea en la malla, el turno terminará para el cliente (jugador).
+   * El archivo JSON será enviado a través del servidor para que la malla del otro cliente(jugador) sea actualizada.
     * El turno para el otro cliente(jugador) inicia ya con los cambios efectuados.
 
 <u>12. El cliente quiere conocer el estado del juego en tiempo real.</u>
 
-    * El servidor debe ser capaz de actualizar la malla en tiempo real, por lo que debe estar constantemente enviando y 
-      recibiendo las acciones de cada jugador
+   * El servidor debe ser capaz de actualizar la malla en tiempo real, por lo que debe estar constantemente enviando y 
+     recibiendo las acciones de cada jugador
 
 <u>13. El cliente quiere leer el archivo JSON para graficar lo que el servidor muestra en la malla</u>
 
-    * Una vez la aplicación del jugador recibe el archivo JSON del otro jugador por parte del servidor, dicho archivo se 
-      lee y se efectúan los cambios que contenga sobre la malla
+   * Una vez la aplicación del jugador recibe el archivo JSON del otro jugador por parte del servidor, dicho archivo se 
+     lee y se efectúan los cambios que contenga sobre la malla
 
 <u>14. Al terminar, se crea un nuevo juego y se toman los primeros jugadores de la  cola.</u>
 
-    * El servidor borra la anterior malla y reinicia los puntajes a 0
-    * Se crea una nueva malla limpia y se toman a los primeros dos jugadores en ingresar a la cola.
+   * El servidor borra la anterior malla y reinicia los puntajes a 0
+   * Se crea una nueva malla limpia y se toman a los primeros dos jugadores en ingresar a la cola.
 
 <u>15. El servidor indica a los jugadores cuando el juego termina</u>
 
-    * El juego termina cuando ya no haya movimientos o cuando se complete un cierto número de puntos</u>
-
+   * El juego termina cuando ya no haya movimientos o cuando se complete un cierto número de puntos</u>

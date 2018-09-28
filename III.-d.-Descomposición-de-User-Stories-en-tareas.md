@@ -41,26 +41,26 @@
     * Cada línea valdrá 3 puntos, mientras más líneas contenga la figura más puntos se sumarán al jugador
 
 10. El servidor quiere enviar el estado de la malla cuando el cliente lo solicite (al soltar el mouse).
-   * Se creará un archivo JSON donde se guardará el estado de la malla.
-   * Este archivo será enviado y recibido a través del servidor a ambos clientes (jugadores).
+    * Se creará un archivo JSON donde se guardará el estado de la malla.
+    * Este archivo será enviado y recibido a través del servidor a ambos clientes (jugadores).
 
 11. El cliente quiere enviar sus acciones al servidor para que se actualice.
-   * Cuando se complete una línea en la malla, el turno terminará para el cliente (jugador).
-   * El archivo JSON será enviado a través del servidor para que la malla del otro cliente(jugador) sea actualizada.
-   * El turno para el otro cliente(jugador) inicia ya con los cambios efectuados.
+    * Cuando se complete una línea en la malla, el turno terminará para el cliente (jugador).
+    * El archivo JSON será enviado a través del servidor para que la malla del otro cliente(jugador) sea actualizada.
+    * El turno para el otro cliente(jugador) inicia ya con los cambios efectuados.
 
 12. El cliente quiere conocer el estado del juego en tiempo real.
-   * El servidor debe ser capaz de actualizar la malla en tiempo real, por lo que debe estar constantemente enviando y 
-     recibiendo las acciones de cada jugador
+    * El servidor debe ser capaz de actualizar la malla en tiempo real, por lo que debe estar constantemente enviando y 
+      recibiendo las acciones de cada jugador
 
 13. El cliente quiere leer el archivo JSON para graficar lo que el servidor muestra en la malla
-   * Una vez la aplicación del jugador recibe el archivo JSON del otro jugador por parte del servidor, dicho archivo se 
-     lee y se efectúan los cambios que contenga sobre la malla
+    * Una vez la aplicación del jugador recibe el archivo JSON del otro jugador por parte del servidor, dicho archivo se 
+      lee y se efectúan los cambios que contenga sobre la malla
 
 14. Al terminar, se crea un nuevo juego y se toman los primeros jugadores de la  cola.
-   * El servidor borra la anterior malla y reinicia los puntajes a 0
-   * Se crea una nueva malla limpia y se toman a los primeros dos jugadores en ingresar a la cola.
+    * El servidor borra la anterior malla y reinicia los puntajes a 0
+    * Se crea una nueva malla limpia y se toman a los primeros dos jugadores en ingresar a la cola.
 
 15. El servidor indica a los jugadores cuando el juego termina
-   * El juego termina cuando ya no haya movimientos o cuando se complete un cierto número de puntos
+    * El juego termina cuando ya no haya movimientos o cuando se complete un cierto número de puntos
 

@@ -1,17 +1,17 @@
 <u>1. El jugador quiere realizar una petición para jugar.</u>
 
-    * Se creará una ventana de espera para los dos primeros jugadores que iniciarán el juego sin estar en la cola.
-    * Se creará otra ventana de espera para cuando hayan 3 o más jugadores.
+   * Se creará una ventana de espera para los dos primeros jugadores que iniciarán el juego sin estar en la cola.
+   * Se creará otra ventana de espera para cuando hayan 3 o más jugadores.
 
 <u>2. El jugador quiere realizar una petición para jugar.</u>
 
-    * Se creará una ventana de espera para los dos primeros jugadores que iniciarán el juego sin estar en la cola.
-    * Se creará otra ventana de espera para cuando hayan 3 o más jugadores.
+   * Se creará una ventana de espera para los dos primeros jugadores que iniciarán el juego sin estar en la cola.
+   * Se creará otra ventana de espera para cuando hayan 3 o más jugadores.
 
 <u>3. El servidor recibe la petición e ingresa al jugador a una cola</u>
 
-    * El servidor recibe los datos del jugador e inserta estos datos a una cola manejada internamente por el mismo.
-    * Cuando un jugador está en la cola, se le enviará un mensaje indicando que espere.
+   * El servidor recibe los datos del jugador e inserta estos datos a una cola manejada internamente por el mismo.
+   * Cuando un jugador está en la cola, se le enviará un mensaje indicando que espere.
 
 <u>4. El servidor quiere verificar que hayan dos jugadores para iniciar el juego.</u>
 

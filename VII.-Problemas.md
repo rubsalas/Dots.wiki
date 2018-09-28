@@ -1,0 +1,3 @@
+   * Uno de los problemas encontrados durante la realización fue la comunicación de JSON entre le cliente y el servidor, ya que implicó todo un reto generar el JSON y que este fuera recibido por el servidor y actualizado en el cliente.
+
+   * Otro problema presentado fue la realización de la lógica para cerrar las figuras y otorgar los puntos a cada jugador. Esto porque primero se trabajó con la trayectoria que seguían las líneas realizadas por los jugadores, lo cual requería hacer muchas validaciones, siendo poco eficiente y en algunos casos hubo lógica contradictoria. Este problema fue solucionado definiendo líneas “invisibles” para cada par de puntos y luego mostradas, y cuando el cuadrado o triángulo fuera mostrado, se otorgarían los puntos.

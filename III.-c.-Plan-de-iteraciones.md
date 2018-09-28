@@ -1,5 +1,7 @@
 <u>Primera Iteración</u>
+
 Duración aproximada: 2 semanas
+
 	Para la primera iteración se iniciará a implementar el servidor empezando a conectar clientes a este por medio de sockets. El jugador podrá iniciar el juego para hacer una petición para participar de este. Este podrá dibujar segmentos de rectas entre puntos para unirlos mientras se turna con su contrincante. El servidor estará atento a las acciones que enviará el cliente para que se produzca una actualización. El estado de la malla será enviado cuando el cliente lo solicite, esto ocurrirá cuando se haya completado el segmento que desee el jugador, específicamente cuando suelte el mouse.	
 
 <u>Segunda Iteración</u>

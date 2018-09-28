@@ -1,3 +1,5 @@
+III. Planificación y Administración
+
 III. a. Features e Historias de Usuario
 
 Para llevar a cabo el trabajo que debemos hacer, decidimos dividir el conjunto de tareas a realizar en features que consideramos que la versión final de la aplicación debe poseer, estos features a su vez están divididos en iteraciones y van ordenados en cuanto al valor que tienen para la aplicación y la frecuencia con la que serán utilizados:
